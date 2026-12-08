@@ -64,6 +64,8 @@ summary: 去公园走了一圈，带上了相机。
 | `published` | 设为 `false`，将文章标记为草稿；正式发布时移除此项。 |
 | `listed` | 设为 `false`，从首页、搜索、标签、RSS 与相邻文章导航中排除。 |
 | `sitemap` | 设为 `false`，从站点地图中排除。 |
+| `description` | 可选，为搜索结果与分享卡片提供具体描述；未填写时使用 `summary`。 |
+| `last_modified_at` | 可选，填写实际更新日期（带时区）；用于站点地图和文章结构化数据，勿在每次构建时自动刷新。 |
 | `comments` | 设为 `false`，关闭该篇文章的评论。 |
 | `comment_path` | 可选，指定评论关联路径；文章地址变化时可填写原路径，保留已有评论。 |
 
@@ -103,7 +105,7 @@ summary: 去公园走了一圈，带上了相机。
 
 ## 维护说明
 
-- **站点信息**：标题、描述、语言等统一在 `_config.yml` 中维护；页面元信息与首页结构化数据由模板生成。
+- **站点信息**：标题、描述、语言和作者统一在 `_config.yml` 中维护；模板生成首页 `WebSite`、文章 `BlogPosting` 与关于页 `ProfilePage` 结构化数据，作者链接与页面可见信息保持一致。
 - **搜索**：导航栏提供搜索入口；首页实时筛选，其他页面提交后跳转至首页。按 Esc 或清空输入可恢复完整列表。
 - **资源版本**：修改 CSS、JavaScript 或站点图标时，同步更新 `_config.yml` 的 `asset_version` 与 `sw.js` 的 `ASSET_VERSION`。
 - **搜索结果名称与图标**：首页的 `WebSite` 结构化数据与 `og:site_name` 使用 `SEOTitle`；与页面显示的 `title` 保持一致。图标使用固定 URL，不追加资源版本参数。发布后可在 Google Search Console 检查首页 `https://blog.twomelon.com/` 并请求编入索引；名称与图标由 Google 自动决定，重新抓取和处理可能需要数天至数周。

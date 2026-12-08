@@ -71,6 +71,7 @@ h1, h2, h3, p { margin: 0; }
 .home { padding-top: 52px; }
 .eyebrow { color: var(--muted); font-size: 12px; letter-spacing: .12em; margin-bottom: 21px; }
 .writing { max-width: 900px; padding-bottom: 78px; }
+.home-description { margin-bottom: 24px; color: var(--muted); font-size: 13px; line-height: 1.8; }
 .section-bar { display: flex; align-items: baseline; gap: 16px; margin-bottom: 22px; }
 .section-bar h2 { font-size: 14px; font-family: var(--sans); font-weight: var(--title-weight); color: var(--ink); }
 .article-count { margin-left: 8px; font: 11px var(--sans); color: var(--muted); vertical-align: middle; }

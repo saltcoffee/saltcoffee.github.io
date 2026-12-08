@@ -1,14 +1,17 @@
 ---
 layout: default
+last_modified_at: 2026-12-08T15:30:00+08:00
 ---
 {% include articles.html %}
 <div class="shell home">
   <section class="writing" id="writing" aria-labelledby="writing-title" data-article-index>
+    <h1 class="sr-only" id="writing-title">{{ site.title | escape }}</h1>
+    <p class="home-description">{{ site.description | escape }}</p>
     <div class="article-list">
       {% assign year_groups = dated_articles | group_by_exp: 'post', "post.date | date: '%Y'" %}
       {% for year_group in year_groups %}
       <section class="article-year-group" aria-labelledby="article-year-{{ year_group.name }}" data-article-year-group>
-        <h3 class="article-year" id="article-year-{{ year_group.name }}">{{ year_group.name }}</h3>
+        <h2 class="article-year" id="article-year-{{ year_group.name }}">{{ year_group.name }}</h2>
         <div class="article-year-entries">
           {% for post in year_group.items %}
           {% include article-entry.html article=post %}
@@ -18,7 +21,7 @@ layout: default
       {% endfor %}
       {% if undated_articles.size > 0 %}
       <section class="article-year-group" aria-labelledby="article-year-undated" data-article-year-group>
-        <h3 class="article-year" id="article-year-undated">未注明年份</h3>
+        <h2 class="article-year" id="article-year-undated">未注明年份</h2>
         <div class="article-year-entries">
           {% for post in undated_articles %}
           {% include article-entry.html article=post %}
