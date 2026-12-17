@@ -1,6 +1,5 @@
 title: 瓜瓜的博客
 SEOTitle: 瓜瓜的博客
-description: 瓜瓜的个人博客，记录胶片摄影、编程与生活随笔。
 url: "https://blog.twomelon.com"
 baseurl: ""
 # 修改静态资源时，与 sw.js 中的 ASSET_VERSION 同步更新。
